@@ -1,29 +1,26 @@
-# 🏀 Basketball Points Counter App
+🏀 Basketball Points Counter
 
-A simple and intuitive mobile app built with Flutter to keep track of basketball scores between two teams — Team A and Team B.
+This is my first Flutter project.
+It is a simple app that counts basketball points for two teams.
 
-## 📱 Features
+📱 What the App Does
 
-- Add 1, 2, or 3 points for either team.
-- Reset scores with a single tap.
-- Clean and responsive UI.
+Add 1, 2, or 3 points to Team A or Team B
 
-## 🛠️ Built With
+Update scores instantly
 
-- [Flutter](https://flutter.dev/) (Dart)
-- Material Design
+Reset both scores to 0
 
-## 🚀 Getting Started
+💡 How It Works
 
-### Prerequisites
+Uses StatefulWidget to manage score changes
 
-- Flutter SDK: [Install Flutter](https://docs.flutter.dev/get-started/install)
-- An IDE like VS Code or Android Studio
+Uses setState() to update the UI when buttons are pressed
 
-### Installation
+Built using basic Flutter widgets like Column, Row, Text, and ElevatedButton
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/your-username/basketball-points-counter.git
-   cd basketball-points-counter
-"# Basketball-Points-Counter" 
+🚀 Built With
+
+Flutter
+
+Dart
